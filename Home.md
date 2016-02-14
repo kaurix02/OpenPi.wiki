@@ -1,5 +1,3 @@
-Welcome to the OpenPi wiki!
-
 # OpenPi
 
 ##Functional Requirements
