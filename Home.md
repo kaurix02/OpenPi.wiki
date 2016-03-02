@@ -1,5 +1,7 @@
 # OpenPi
 
+[Pizza in the cloud](http://openpi.azurewebsites.net/OpenPi/)
+
 ##Functional Requirements
 
 1. OpenPi shall have an ability to log in, log out and registration options
