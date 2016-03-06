@@ -3,6 +3,7 @@
 OpenPi on pitsade tellimiskeskond, kus on võimalik tellida sobiv pitsa menüüst või siis ise pitsa kokku panna. Kui klient soovib ise pitsa kokku panna, siis antakse ette pitsapõhi ning kastme ja pitsakatted valib klient. Menüüs on ainult pitsad, teisi toite ei pakuta, küll aga on võimalik osta erinevaid jooke. Kliendil on võimalik pitsa kätte saada kahel viisil- minna restorani järele või kasutada kullerteenust,mis lisandub hinnale. Rakenduse analoogi on võimalik näha [siin](https://order.pizzahut.com/site/menu/pizza)
 
 ** Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada**
+
 * Java
 * Postgresql (projekti lõpus Azure SQL)
 * Java Spring MVC (sh Java Spring Security)
