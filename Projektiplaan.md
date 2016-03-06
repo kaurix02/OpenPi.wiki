@@ -38,6 +38,8 @@ Javascript+CSS.
 
 Andmete salvestamine andmebaasi
 
+HTML, CSS
+
 
 **Etapp 3 (27.03)**
 
