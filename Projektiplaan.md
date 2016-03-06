@@ -1,16 +1,30 @@
 **Lühikirjeldus**
 
-OpenPi on pitsade tellimiskeskond, kus on võimalik tellida sobiv pitsa menüüst või siis ise pitsa kokku panna. Kui klient soovib ise pitsa kokku panna, siis antakse ette pitsapõhi ning kastme ja pitsakatted valib klient. Menüüs on ainult pitsad, teisi toite ei pakuta, küll aga on võimalik osta erinevaid jooke. Kliendil on võimalik pitsa kätte saada kahel viisil- minna restorani järele või kasutada kullerteenust. Rakenduse analoogi on võimalik näha [siin](https://order.pizzahut.com/site/menu/pizza)
+OpenPi on pitsade tellimiskeskond, kus on võimalik tellida sobiv pitsa menüüst või siis ise pitsa kokku panna. Kui klient soovib ise pitsa kokku panna, siis antakse ette pitsapõhi ning kastme ja pitsakatted valib klient. Menüüs on ainult pitsad, teisi toite ei pakuta, küll aga on võimalik osta erinevaid jooke. Kliendil on võimalik pitsa kätte saada kahel viisil- minna restorani järele või kasutada kullerteenust,mis lisandub hinnale. Rakenduse analoogi on võimalik näha [siin](https://order.pizzahut.com/site/menu/pizza)
 
-**Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada**
+** Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada**
 * Java
+* Postgresql (projekti lõpus Azure SQL)
+* Java Spring MVC (sh Java Spring Security)
+* Hibernate
+* Azure app service
+* Javascript+ Jquery
+* CSS
+* HTML 
+* AJAX+ JSON
+
+
+
+
+
+
 
 
 **Meeskonna ja rolli kirjeldus**
 
-Eksperimenteerime koostööd ilma kindla juhita, kuna tegu on väikse rühmaga. Alan jälgib üldjoontes, et asjad oleks korras ja püsiksime graafikus, kuid teistel rühmaliikmetel on samuti kohtustus seda teha. Rollid võivad muutuda olenevalt sellest, kui palju kellelgi parajasjagu aega või mille vastu eriliselt huvi on. Üritame panustada võrdselt.
+Eksperimenteerime koostööd ilma kindla juhita, kuna tegu on väga väikse rühmaga. Alan jälgib üldjoontes, et asjad oleks korras ja püsiksime graafikus, kuid teistel rühmaliikmetel on samuti kohustus seda teha. Rollid võivad muutuda olenevalt sellest, kui palju kellelgi parajasjagu aega või mille vastu eriliselt huvi on. Kõik tähtsamad sammud räägime läbi ning otsuste osas peame konsensuse saavutama. Üritame panustada võrdselt.
 
-Etappide eesmärgid ja ajakava (tähtaeg/esitamine)
+**Etappide eesmärgid ja ajakava (tähtaeg/esitamine)**
 
 Etapp 1 (19.02/26.02)
 
