@@ -23,36 +23,45 @@ Eksperimenteerime koostööd ilma kindla juhita, kuna tegu on väga väikse rüh
 **Etapp 1 (14.02)**
 
 Rakenduse koodirepositooriumi üles seadmine
+
 Prototüüp
 
 **Etapp 2 (06.03)**
 
 Projektiplaan
+
 Rakenduse ülesseadmine testkeskkonda
+
 HTML + CSS. Rakenduse staatilise põhja loomine
 
 **Etapp 3 (27.03)**
 
 HTML + CSS. Rakenduse staatilise põhja edasi arendamine
+
 Javascript+jQuery. Lahenduse kliendikihile dünaamika lisamine Javascript ning jQuery abil.
+
 AJAX
 
 **Etapp 4 (10.04)**
 
 Serveripoolse dünaamika lisamine
+
 Andmete salvestamine andmebaasi
-Meldimise realiseerimine
+
 
 **Etapp 5 (24.04)**
 
 HTML. Andmete surumine statistikakuvadele reaalajas.
-Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+
+
 Mittefunktsionaalsete nõuete verifitseerimine.
+
 Päringute arvu ja mahu piiramine
 
 **Etapp 6 (08.05)**
 
 Automaattestid
+
 Jõudlustestid
 
 **Etapp 7 (22.05)**
