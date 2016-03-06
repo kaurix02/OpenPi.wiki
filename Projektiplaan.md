@@ -32,7 +32,12 @@ Projektiplaan
 
 Rakenduse ülesseadmine testkeskkonda
 
-HTML + CSS. Rakenduse staatilise põhja loomine
+Andmebaasiga andmete esitamine
+
+Javascript+CSS.
+
+Andmete salvestamine andmebaasi
+
 
 **Etapp 3 (27.03)**
 
