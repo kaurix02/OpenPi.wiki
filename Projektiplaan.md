@@ -47,8 +47,6 @@ Kujundus, sisu ja loogika on eraldatud (2p)
 
 **Etapp 3 (27.03)**
 
-Heade praktikate järgimine 
-
 Veebilehel sisu esitamine kaardil (3p)
 
 HTML kehtivus (2p)
