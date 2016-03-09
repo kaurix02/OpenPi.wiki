@@ -47,6 +47,8 @@ Kujundus, sisu ja loogika on eraldatud (2p)
 
 **Etapp 3 (27.03)**
 
+Heade praktikate järgimine 
+
 Veebilehel sisu esitamine kaardil (3p)
 
 HTML kehtivus (2p)
@@ -72,6 +74,7 @@ Interaktiivne ehk rakendusesisene abiinfo (1p)
 **Etapp 4 (10.04)**
 
 Andmete surumine (3p)
+
 
 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 
