@@ -73,8 +73,11 @@ Interaktiivne ehk rakendusesisene abiinfo (1p)
 
 Andmete surumine (3p)
 
+CDN failide test (1p)
 
 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
+
+AJAX viited (1p)
 
 XML-põhiste keelte kooskasutus (3p)
 
