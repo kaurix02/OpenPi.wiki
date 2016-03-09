@@ -47,7 +47,7 @@ Kujundus, sisu ja loogika on eraldatud (2p)
 
 **Etapp 3 (27.03)**
 
-HTML + CSS. Rakenduse staatilise põhja edasi arendamine
+Veebilehel sisu esitamine kaardil (3p)
 
 HTML kehtivus (2p)
 
@@ -57,16 +57,27 @@ AJAX (3p)
 
 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
 
+Leheosade hilisem laadimine (1p)
+
 Agregeeritud andmete esitamine (1p)
 
 Meldimise (1p)
+
+Pangalingi kasutamine (3p)
+
+Mitmekeelne kasutajaliides (3p)
 
 Interaktiivne ehk rakendusesisene abiinfo (1p)
 
 **Etapp 4 (10.04)**
 
+Andmete surumine (3p)
+
+Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
+
 Serveripoolse dünaamika lisamine
 
+XML-põhiste keelte kooskasutus (3p)
 
 **Etapp 5 (24.04)**
 
