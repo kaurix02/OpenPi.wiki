@@ -22,21 +22,21 @@ Eksperimenteerime koostööd ilma kindla juhita, kuna tegu on väga väikse rüh
 
 **Etapp 1 (14.02)**
 
-Rakenduse koodirepositooriumi üles seadmine
+Rakenduse koodirepositooriumi üles seadmine (1p)
 
-Prototüüp
+Prototüüp (3p)
 
 **Etapp 2 (06.03)**
 
-Projektiplaan
+Projektiplaan (6p)
 
-Rakenduse ülesseadmine testkeskkonda
+Rakenduse ülesseadmine testkeskkonda (6p)
 
-Andmebaasiga andmete esitamine
+Andmebaasiga andmete esitamine(1p)
 
 Javascript+CSS.
 
-Andmete salvestamine andmebaasi
+Andmete salvestamine andmebaasi (1p)
 
 HTML
 
@@ -47,19 +47,18 @@ HTML + CSS. Rakenduse staatilise põhja edasi arendamine
 
 Javascript+jQuery. Lahenduse kliendikihile dünaamika lisamine Javascript ning jQuery abil.
 
-AJAX
+AJAX (3p)
 
 **Etapp 4 (10.04)**
 
 Serveripoolse dünaamika lisamine
-
-Andmete salvestamine andmebaasi
 
 
 **Etapp 5 (24.04)**
 
 HTML. Andmete surumine statistikakuvadele reaalajas.
 
+Autentimine (Facebook, 3p)
 
 Mittefunktsionaalsete nõuete verifitseerimine.
 
