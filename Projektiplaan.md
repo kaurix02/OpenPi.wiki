@@ -36,7 +36,7 @@ Rakenduse ülesseadmine testkeskkonda (6p)
 
 Andmebaasiga andmete esitamine(1p)
 
-Javascript+CSS.
+HTML+CSS.
 
 Andmete salvestamine andmebaasi (1p)
 
