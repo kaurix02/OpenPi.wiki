@@ -75,19 +75,21 @@ Andmete surumine (3p)
 
 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 
-Serveripoolse dünaamika lisamine
-
 XML-põhiste keelte kooskasutus (3p)
 
 **Etapp 5 (24.04)**
 
-HTML. Andmete surumine statistikakuvadele reaalajas.
+HTML. 
+
+Andmete surumine (3p)
 
 Autentimine (Facebook, 3p)
 
+Autoriseerimine (3p)
+
 Mittefunktsionaalsete nõuete verifitseerimine.
 
-Päringute arvu ja mahu piiramine
+Päringute arvu ja mahu piiramine (6p)
 
 **Etapp 6 (08.05)**
 
