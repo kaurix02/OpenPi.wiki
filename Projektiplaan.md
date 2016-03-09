@@ -18,6 +18,8 @@ OpenPi on pitsade tellimiskeskond, kus on võimalik tellida sobiv pitsa menüüs
 
 Eksperimenteerime koostööd ilma kindla juhita, kuna tegu on väga väikse rühmaga. Alan jälgib üldjoontes, et asjad oleks korras ja püsiksime graafikus, kuid teistel rühmaliikmetel on samuti kohustus seda teha. Rollid võivad muutuda olenevalt sellest, kui palju kellelgi parajasjagu aega või mille vastu eriliselt huvi on. Kõik tähtsamad sammud räägime läbi ning otsuste osas peame konsensuse saavutama. Üritame panustada võrdselt.
 
+[Trello](https://trello.com/b/apB7ACI6/openpi)
+
 **Etappide eesmärgid ja ajakava (tähtaeg/esitamine)**
 
 **Etapp 1 (14.02)**
