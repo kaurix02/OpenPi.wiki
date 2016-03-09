@@ -28,6 +28,8 @@ Prototüüp (3p)
 
 **Etapp 2 (06.03)**
 
+Aknasuuruste tugi (1p)
+
 Projektiplaan (6p)
 
 Rakenduse ülesseadmine testkeskkonda (6p)
@@ -40,12 +42,16 @@ Andmete salvestamine andmebaasi (1p)
 
 HTML
 
+Kujundus, sisu ja loogika on eraldatud (2p)
+
 
 **Etapp 3 (27.03)**
 
 HTML + CSS. Rakenduse staatilise põhja edasi arendamine
 
-Javascript+jQuery. Lahenduse kliendikihile dünaamika lisamine Javascript ning jQuery abil.
+HTML kehtivus (2p)
+
+Javascript. Lahenduse kliendikihile dünaamika lisamine Javascript abil.
 
 AJAX (3p)
 
@@ -66,8 +72,8 @@ Päringute arvu ja mahu piiramine
 
 **Etapp 6 (08.05)**
 
-Automaattestid
+Automaattestid (6p)
 
-Jõudlustestid
+Jõudlustestid (6p)
 
 **Etapp 7 (22.05)**
