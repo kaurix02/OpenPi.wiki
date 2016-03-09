@@ -55,6 +55,14 @@ Javascript. Lahenduse kliendikihile dünaamika lisamine Javascript abil.
 
 AJAX (3p)
 
+Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
+
+Agregeeritud andmete esitamine (1p)
+
+Meldimise (1p)
+
+Interaktiivne ehk rakendusesisene abiinfo (1p)
+
 **Etapp 4 (10.04)**
 
 Serveripoolse dünaamika lisamine
