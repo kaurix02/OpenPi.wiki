@@ -26,9 +26,13 @@ Eksperimenteerime koostööd ilma kindla juhita, kuna tegu on väga väikse rüh
 
 Rakenduse koodirepositooriumi üles seadmine (1p)
 
+Meldimine (1p) 
+
 Prototüüp (3p)
 
 **Etapp 2 (06.03)**
+
+Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
 
 Aknasuuruste tugi (1p)
 
