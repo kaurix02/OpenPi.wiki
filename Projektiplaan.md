@@ -26,8 +26,6 @@ Eksperimenteerime koostööd ilma kindla juhita, kuna tegu on väga väikse rüh
 
 Rakenduse koodirepositooriumi üles seadmine (1p)
 
-Meldimine (1p) 
-
 Prototüüp (3p)
 
 **Etapp 2 (06.03)**
@@ -49,6 +47,8 @@ Andmete salvestamine andmebaasi (1p)
 HTML
 
 Kujundus, sisu ja loogika on eraldatud (2p)
+
+Meldimine (1p)
 
 
 **Etapp 3 (27.03)**
