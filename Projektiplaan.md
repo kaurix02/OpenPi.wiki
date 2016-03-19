@@ -44,8 +44,6 @@ HTML+CSS.
 
 Andmete salvestamine andmebaasi (1p)
 
-HTML
-
 Kujundus, sisu ja loogika on eraldatud (2p)
 
 Meldimine (1p)
