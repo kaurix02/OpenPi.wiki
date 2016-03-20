@@ -4,14 +4,23 @@
 Expected:
 
 Muu:
+
 Aknasuuruste tugi
+
 Kujundus, sisu ja loogika on eraldatud
+
 Validaatorid
+
 POST, GET, PUT, HEAD jt. käskude korrektne kasutamine
+
 URI-de korrektne kasutamine
+
 Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita (käitumine võib erineda javascripti toe korral käitumisest)
+
 Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
+
 Infoturbe heade praktikate järgimine (parool ei ole koodihoidlas)
+
 HTML ja CSS kehtivus
 
 1p/each
