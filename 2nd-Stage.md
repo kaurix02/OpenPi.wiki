@@ -39,6 +39,8 @@ HTML ja CSS kehtivus
 
 2.7 XML/XAML
 
+2.9 Autoriseerimine
+
 6p/each
 
 3.5 Testkeskkond (Azure!)
