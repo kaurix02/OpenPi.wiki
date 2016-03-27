@@ -2,6 +2,12 @@
 
 ## Esitlemiseks
 
+1.5 Leheosade hilisem laadimine (1p) (Fun Pizza Facts)
+
+1.7 AJAX viited (bookmarks) (1p)
+
+2.3 Autentimine (Facebook) (3p)
+
 2.4 AJAX (3p)
 
 2.8 Mitmekeelne kasutajaliides (3p)
@@ -36,19 +42,13 @@
 
 ## Tegemata
 
-1.5 Leheosade hilisem laadimine (1p)
-
 1.6 Interaktiivne abiinfo (1p)
-
-1.7 AJAX bookmarks (1p)
 
 1.9 CDN & local (1p)
 
 2.1 Data push (3p)
 
 2.2 Pangalink (3p)
-
-2.3 Autentimine (Facebook) (3p)
 
 2.5 Veebilehe sisu kaartil (3p)
 
