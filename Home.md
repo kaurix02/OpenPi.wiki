@@ -6,6 +6,8 @@
 
 2.2 Pangalink (3p)
 
+2.5 Veebilehe sisu kaartil (3p)
+
 ## Hinnatud
 
 ### 3. etapp (27,8p)
@@ -51,8 +53,6 @@
 1.9 CDN & local (1p)
 
 2.1 Data push (3p)
-
-2.5 Veebilehe sisu kaartil (3p)
 
 2.6 Offline kasutus (3p)
 
