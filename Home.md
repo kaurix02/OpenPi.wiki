@@ -1,14 +1,22 @@
 [Pizza in the cloud](http://openpi.azurewebsites.net/OpenPi/)
 
-## Esitlemiseks
+## Esitamiseks
+
+1.9 CDN & local (1p)
+
+2.1 Data push (3p)
+
+2.6 Offline kasutus (3p)
+
+## Hinnatud
+
+### 4. etapp (18,1p)
 
 1.6 Interaktiivne abiinfo (1p)
 
 2.2 Pangalink (3p)
 
 2.5 Veebilehe sisu kaartil (3p)
-
-## Hinnatud
 
 ### 3. etapp (27,8p)
 
@@ -50,15 +58,9 @@
 
 ## Tegemata
 
-1.9 CDN & local (1p)
+3.1 ID-kaart (6p) - Azure'i keskkonnast tingitud probleem.
 
-2.1 Data push (3p)
-
-2.6 Offline kasutus (3p)
-
-3.1 ID-kaart (6p)
-
-3.2 Optimeerimne (6p)
+3.2 Optimeerimine (6p)
 
 3.3 Automaattestid (6p)
 
