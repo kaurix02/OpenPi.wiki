@@ -8,6 +8,8 @@
 
 2.6 Offline kasutus (3p)
 
+3.3 Automaattestid (6p)
+
 ## Hinnatud
 
 ### 4. etapp (18,1p)
@@ -61,7 +63,5 @@
 3.1 ID-kaart (6p) - Azure'i keskkonnast tingitud probleem.
 
 3.2 Optimeerimine (6p)
-
-3.3 Automaattestid (6p)
 
 3.4 Jõudlustestid (6p)
