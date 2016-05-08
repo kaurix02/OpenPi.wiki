@@ -2,15 +2,21 @@
 
 ## Esitamiseks
 
+3.3 Automaattestid (6p)
+
+3.2 Optimeerimine (6p) <https://github.com/kaurix02/OpenPi/wiki/Optimeerimine/>
+
+3.4 Jõudlustestid (6p)
+
+## Hinnatud
+
+### 5. etapp (19,6p)
+
 1.9 CDN & local (1p)
 
 2.1 Data push (3p)
 
 2.6 Offline kasutus (3p)
-
-3.3 Automaattestid (6p)
-
-## Hinnatud
 
 ### 4. etapp (18,1p)
 
@@ -61,7 +67,3 @@
 ## Tegemata
 
 3.1 ID-kaart (6p) - Azure'i keskkonnast tingitud probleem.
-
-3.2 Optimeerimine (6p)
-
-3.4 Jõudlustestid (6p)
