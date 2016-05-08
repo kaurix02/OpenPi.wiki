@@ -42,4 +42,6 @@ Väidab, et HTML kirjeldab vaid 8% lõpuks nähtavast infost. Täpsemalt ülejä
 
 ![Faktide leht](https://27tj0w-ch3302.files.1drv.com/y3mPDtAfUI_PI0uuXGd3hVsP45eF1iSLPGL4Vhp8Ev3yCGS0_dqI6Syu1s0OZj_vTp4Jafa9MBjxFyvjDKsFt0l9ddf-470PHOsYQxuU9YsfIwNt9gbOCTWvplk8NCDl5OtcmOLTMBHdDsubBNTJUfU5AUUvXbyfrQTInBDq8J_DKs?width=989&height=337&cropmode=none)
 
-Keskmiselt paranesid lehekülgede hinnangud 4.75 punkti võrra, kõik leheküljed said 'rohelise' hinnangu (85+ punkti).
+Keskmiselt paranesid lehekülgede hinnangud 4.75 punkti võrra, kõik leheküljed said 'rohelise' hinnangu (85+ punkti). Alguses vaatlemata lehed ('Meist', 'Kontakt') said lõpptulemuseks 90/100.
+
+Märkus: lehekülje hindamiseks PageSpeediga soovitame eelnevalt lehekülg teises aknas/sakis avada - nõnda on kindlustatud, et lehekülg on 'ärkvel' ning analüüs toimib. (Azure'i tasuta veebirakenduse eripära)
